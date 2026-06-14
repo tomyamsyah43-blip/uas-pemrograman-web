@@ -1,0 +1,11 @@
+admin
+username : admin
+password : 123456
+
+sales
+username : andi
+password : 123456
+
+manager
+username : manager
+password : 123456

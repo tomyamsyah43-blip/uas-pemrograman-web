@@ -1,0 +1,10 @@
+<?php
+include "../config/auth.php";
+include "../config/koneksi.php";
+
+$id = $_GET['id'];
+
+mysqli_query($conn, "DELETE FROM produk WHERE id_produk='$id'");
+
+header("Location: index.php");
+?>
