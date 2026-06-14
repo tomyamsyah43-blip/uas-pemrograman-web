@@ -1,5 +1,7 @@
 <?php
 
+#AUTHOR ANTOMY AMSYAH
+
 session_start();
 
 include "config/koneksi.php";
